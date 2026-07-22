@@ -1,0 +1,11 @@
+{
+  "cloudflareToken": "[REDACTED]",
+  "serviceAccountKey": "[REDACTED]",
+  "sessionSecret": "[REDACTED]",
+  "debugApiKey": "[REDACTED]",
+  "backupPassword": "[REDACTED]",
+  "smtp": {
+    "host": "corp-mail01",
+    "user": "alerts@corp-mail01"
+  }
+}
